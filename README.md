@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/pravin_kawthale), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [First Name Basis](./practice/spark/first-name-basis) | Spark | Medium | 2026-12-25 |
 | [Bought and Kept](./practice/spark/bought-and-kept) | Spark | Easy | 2026-12-25 |
 | [The Cold Aisle](./practice/python/the-cold-aisle) | Python | Medium | 2026-12-25 |
 | [The Understudies](./practice/sql/the-understudies) | SQL | Easy | 2026-12-25 |
