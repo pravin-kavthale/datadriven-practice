@@ -2,7 +2,7 @@
 
 *Returning customers come in 2 kinds*
 
-[Spark · Easy · on DataDriven](https://datadriven.io/problems/bought_and_kept)
+[Spark · Medium · on DataDriven](https://datadriven.io/problems/bought_and_kept)
 
 ## How it went
 
