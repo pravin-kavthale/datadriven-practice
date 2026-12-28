@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/pravin_kawthale), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Raise Season](./practice/sql/raise-season) | SQL | Medium | 2026-12-28 |
 | [The Long Way Up](./practice/python/the-long-way-up) | Python | Easy | 2026-12-27 |
 | [The Quiet Shelf](./practice/sql/the-quiet-shelf) | SQL | Easy | 2026-12-27 |
 | [While Supplies Last](./practice/spark/while-supplies-last) | Spark | Medium | 2026-12-26 |
