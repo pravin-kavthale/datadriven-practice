@@ -12,7 +12,7 @@ Scored work from [DataDriven](https://datadriven.io/u/pravin_kawthale), committe
 | [The Quiet Shelf](./practice/sql/the-quiet-shelf) | SQL | Hard | 2026-12-27 |
 | [While Supplies Last](./practice/spark/while-supplies-last) | Spark | Medium | 2026-12-26 |
 | [The Long Way Down](./practice/python/the-long-way-down) | Python | Medium | 2026-12-26 |
-| [Nobody's Byline](./practice/sql/nobody-s-byline) | SQL | Hard | 2026-12-26 |
+| [Nobody's Byline](./practice/sql/nobody-s-byline) | SQL | Easy | 2026-12-26 |
 | [First Name Basis](./practice/spark/first-name-basis) | Spark | Medium | 2026-12-25 |
 | [Bought and Kept](./practice/spark/bought-and-kept) | Spark | Medium | 2026-12-25 |
 | [The Cold Aisle](./practice/python/the-cold-aisle) | Python | Easy | 2026-12-25 |
