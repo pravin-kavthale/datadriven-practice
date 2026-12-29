@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/pravin_kawthale), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Verbose by Design](./practice/sql/verbose-by-design) | SQL | Hard | 2026-12-29 |
 | [Familiar Strangers](./practice/spark/familiar-strangers) | Spark | Hard | 2026-12-29 |
 | [Familiar Strangers](./practice/sql/familiar-strangers) | SQL | Hard | 2026-12-29 |
 | [What Monday Remembers](./practice/sql/what-monday-remembers) | SQL | Medium | 2026-12-29 |
