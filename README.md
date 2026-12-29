@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/pravin_kawthale), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The View From Today](./practice/python/the-view-from-today) | Python | Hard | 2026-12-29 |
 | [Sight Unseen](./practice/spark/sight-unseen) | Spark | Medium | 2026-12-29 |
 | [Verbose by Design](./practice/sql/verbose-by-design) | SQL | Hard | 2026-12-29 |
 | [Familiar Strangers](./practice/spark/familiar-strangers) | Spark | Hard | 2026-12-29 |
