@@ -12,12 +12,10 @@ def longest_span(adjustments, target):
     while right < len(adjustments):
         Sum += adjustments[right]
         if Sum > target:
-            if right == 0:
-                left = right+1
-            else:
-                left = right
-            right =  left
-            Sum=adjustments[right]   
+            while left <=right and Sum > target:
+                Sum -= adjustments[left] 
+                left+=1
+                
         elif Sum  ==  target:
             maximum =  max(maximum,right-left+1)
         right += 1
