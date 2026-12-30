@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/pravin_kawthale), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Night After Night](./practice/sql/night-after-night) | SQL | Medium | 2026-12-30 |
 | [What the Ledger Remembers](./practice/python/what-the-ledger-remembers) | Python | Easy | 2026-12-30 |
 | [The View From Today](./practice/python/the-view-from-today) | Python | Hard | 2026-12-29 |
 | [Sight Unseen](./practice/spark/sight-unseen) | Spark | Medium | 2026-12-29 |
