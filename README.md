@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/pravin_kawthale), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Every Last Worker](./practice/sql/every-last-worker) | SQL | Medium | 2026-12-30 |
 | [Back So Soon](./practice/spark/back-so-soon) | Spark | Hard | 2026-12-30 |
 | [Back So Soon](./practice/sql/back-so-soon) | SQL | Hard | 2026-12-30 |
 | [Pods in Distress](./practice/spark/pods-in-distress) | Spark | Easy | 2026-12-30 |
