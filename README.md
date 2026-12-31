@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/pravin_kawthale), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Portrait of the Ordinary](./practice/python/portrait-of-the-ordinary) | Python | Easy | 2026-12-31 |
 | [One Rung Down](./practice/sql/one-rung-down) | SQL | Medium | 2026-12-31 |
 | [Every Last Worker](./practice/sql/every-last-worker) | SQL | Medium | 2026-12-30 |
 | [Back So Soon](./practice/spark/back-so-soon) | Spark | Hard | 2026-12-30 |
